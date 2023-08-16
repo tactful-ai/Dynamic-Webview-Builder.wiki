@@ -21,7 +21,7 @@ Strong community support and a wide range of third-party libraries. | Progressiv
 
 </div><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">For a Dynamic WebView Builder project, utilizing React.js would be an excellent choice. React's strong community support, flexibility, and emphasis on component reusability align well with the requirements of seamlessly integrating dynamic web content into your project. Its Virtual DOM and efficient rendering mechanism ensure optimal performance, making it a powerful tool for crafting interactive and responsive user interfaces.</span></p></b><br class="Apple-interchange-newline"><!--EndFragment-->
 
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-d0508925-7fff-f704-4d00-e87927bedd98"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: -36pt;" aria-level="2"><h1 dir="ltr" style="line-height:1.38;margin-top:20pt;margin-bottom:6pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Frontend structure&nbsp;</span></h1></li></ol><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+## Frontend structure
 Frontend architecture refers to the way you organize your code, components, and files to create a maintainable and scalable front-end application.
 
 1. Atomic Design:
@@ -44,7 +44,7 @@ Drawbacks:
 * High Maintenance 
 * Degrade Readability
 
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-d0508925-7fff-f704-4d00-e87927bedd98"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: -36pt;" aria-level="3"><h1 dir="ltr" style="line-height:1.38;margin-top:20pt;margin-bottom:6pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">UI Library&nbsp;</span></h1></li></ol><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+## UI Library
 
 <html>
 <body>
@@ -75,7 +75,7 @@ Material-UI (MUI) | Based on Google's Material Design principles | Can result in
 </html>
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-794b0934-7fff-d80c-7c57-fe1acc1c64cb"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: -36pt;" aria-level="4"><h1 dir="ltr" style="line-height:1.38;margin-top:20pt;margin-bottom:6pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">CSS or SCSS&nbsp;</span></h1></li></ol><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+## CSS or SCSS
 
 CSS | SCSS (Sassy CSS)
 -- | --
@@ -87,8 +87,8 @@ Supports @import for importing styles. | Supports @import and extends styles wit
 </div><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">In conclusion, SCSS stands out as a robust and versatile choice for styling, particularly in extensive projects where structured organization and adaptability are crucial. On the other hand, CSS remains the fundamental building block of web design and is well-suited for smaller endeavors or scenarios that don't demand advanced functionalities like our project</span></p></b><br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
 </html>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-794b0934-7fff-d80c-7c57-fe1acc1c64cb"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: -36pt;" aria-level="5"><h1 dir="ltr" style="line-height:1.38;margin-top:20pt;margin-bottom:6pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">CSS architecture 
-&nbsp;</span></h1></li></ol><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+## CSS architecture 
+
 CSS architecture refers to a systematic approach to organizing and structuring your CSS code for better maintainability, scalability, and collaboration among developers.
 
 [CSS modules](https://github.com/css-modules/css-modules)
@@ -100,7 +100,7 @@ BEM (Block Element Modifier): BEM is a naming convention that encourages naming 
 
 <html>
 <body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-1d723bf6-7fff-05fd-58aa-31443b8d5ea8"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: -36pt;" aria-level="6"><h1 dir="ltr" style="line-height:1.38;margin-top:20pt;margin-bottom:6pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Database</span></h1></li></ol><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+## Database
 
 SQL | NoSQL
 -- | --
@@ -112,19 +112,21 @@ Suitable for complex relationships and structured data. | Supports horizontal sc
 </div><br /><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">For a dynamic webview builder, </span><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">NoSQL</span><span style="font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"> might be preferred due to its flexibility and scalability. As dynamic webviews can involve diverse content and interactions, a NoSQL database could handle varying data structures efficiently. However, the choice depends on factors like the specific data requirements, the scale of the project, and your team's familiarity with each technology.</span></p></b><br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
 </html>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-1d723bf6-7fff-05fd-58aa-31443b8d5ea8"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: -36pt;" aria-level="7"><h1 dir="ltr" style="line-height:1.38;margin-top:20pt;margin-bottom:6pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Wireframe</span></h1></li></ol><br /><div dir="ltr" style="margin-left:0pt;" align="left">
-<body>
-
-![](https://raw.githubusercontent.com/aconia-co/messenger-bot-webview-toolkit/master/img-res/builder_selectionlist_15in.png)
-</body>
-
 ***
 
-# The stack used:
+###  The stack used:
 
 * Frontend: React + Atomic structured 
 * Backend: Node + Express
 * Database: NoSQL MongoDB
+
+***
+
+# Wireframe
+
+![](https://raw.githubusercontent.com/aconia-co/messenger-bot-webview-toolkit/master/img-res/builder_selectionlist_15in.png)
+</body>
+
 
 ***
 # Projects Flow
