@@ -10,10 +10,9 @@ Each team member done a research on the available technologies and their best pr
 
 Then we discussed what should we use to build the platform.
 
-### Here is a summary of our discoveries 
+Here is a summary of our discoveries
 
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-d0508925-7fff-f704-4d00-e87927bedd98"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: -36pt;" aria-level="1"><h1 dir="ltr" style="line-height:1.38;margin-top:20pt;margin-bottom:6pt;" role="presentation"><span style="font-size:12pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Frontend Framework&nbsp;</span></h1></li></ol><br /><div dir="ltr" style="margin-left:0pt;" align="left">
-
+## Frontend Framework
 React.js | Vue.js | Angular
 -- | -- | --
 Great for component reusability and composition. | Easy to integrate and learn, suitable for various skill levels. | Comprehensive framework with built-in tools.
