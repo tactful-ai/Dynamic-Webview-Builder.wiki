@@ -4,7 +4,7 @@ Welcome to the WebviewBuilder wiki!
 <body>
 Each team member done a research on the available technologies and their best practice:
 
-[Omar's research]((https://docs.google.com/document/d/1CQCnHHS-Cp3m0M8y1Bd5ORS07yeRLiQHDm6vklPaRX0/edit?usp=sharing))
+[Omar's research](https://docs.google.com/document/d/1CQCnHHS-Cp3m0M8y1Bd5ORS07yeRLiQHDm6vklPaRX0/edit?usp=sharing)
 
 [Veronika's Research](https://docs.google.com/document/d/1hHFt-azrgHFuhpfDlNs2Y4N9YtSDK_Gy_C3k-mifvsc/edit?usp=sharing)
 
